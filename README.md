@@ -13,7 +13,7 @@
 mkdir -p ~/colcon_ws/src
 cd ~/colcon_ws/src
 
-git clone <GitHubのリポジトリURL>
+git clone https://github.com/rsdlab-26008/263432008.git
 ```
 
 ## 2. ビルド
