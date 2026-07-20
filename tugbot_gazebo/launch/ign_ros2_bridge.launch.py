@@ -9,7 +9,7 @@ def generate_launch_description():
                               description='Use simulation (Gazebo) clock if true'),
 
         Node(
-            package='ros_ign_bridge',
+            package='ros_gz_bridge',
             executable='parameter_bridge',
             name='bridge_node',
             arguments=[
